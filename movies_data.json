@@ -1,0 +1,34 @@
+{
+  "KN001": {
+    "title": "Titanik",
+    "year": "1997",
+    "genre": "Drama, Romantika",
+    "description": "Kemada sodir bo'lgan sevgi va fojia haqida",
+    "file_id": null,
+    "file_url": null
+  },
+  "KN002": {
+    "title": "Avatar",
+    "year": "2009",
+    "genre": "Fantastika, Sarguzasht",
+    "description": "Pandora sayyorasidagi hayot haqida",
+    "file_id": null,
+    "file_url": null
+  },
+  "KN": {
+    "title": "Taksi 1",
+    "year": "2009",
+    "genre": "Komediya",
+    "description": "Marsel palitsiyasi xangomalari",
+    "file_id": "BAACAgQAAxkBAAMsaPe2xnmCTth49T8ZJIxgsIwNerEAAi4JAAJSWnhRoXAevbMgOV82BA",
+    "file_url": null
+  },
+  "KN005": {
+    "title": "Prokuror",
+    "year": "2017",
+    "genre": "Kriminal, jangari",
+    "description": "Xitoy kinosi, Ip men o'ynagan",
+    "file_id": "BAACAgQAAxkBAANBaPhUM-VBGZc6WF-6M2RhkDW91eUAAoYYAAKlxflTb4_U3uG_owc2BA",
+    "file_url": null
+  }
+}
