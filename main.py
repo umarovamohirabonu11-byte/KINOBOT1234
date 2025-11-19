@@ -4,7 +4,7 @@ import json
 import os
 
 # Bot tokenini kiriting (BotFather'dan olingan)
-BOT_TOKEN = '7990830031:AAHz5VjeL44MNjQqp2q8FBQpGvnbKyQaz_I'
+BOT_TOKEN = '8260992011:AAEwoq-j3n4_C4iLo5yeDoxpQxdH8FchuJ4'
 
 bot = telebot.TeleBot(BOT_TOKEN)
 
@@ -53,7 +53,7 @@ def save_movies(movies):
 movies_db = load_movies()
 
 # Admin foydalanuvchi ID (o'zingizning Telegram ID)
-ADMIN_ID = 1159100274  # Bu yerga o'z ID ni kiriting (@userinfobot)
+ADMIN_ID = 111111111111  # Bu yerga o'z ID ni kiriting (@userinfobot)
 
 
 @bot.message_handler(commands=['start'])
