@@ -53,7 +53,7 @@ def save_movies(movies):
 movies_db = load_movies()
 
 # Admin foydalanuvchi ID (o'zingizning Telegram ID)
-ADMIN_ID = 111111111111  # Bu yerga o'z ID ni kiriting (@userinfobot)
+ADMIN_ID = 7680270365  # Bu yerga o'z ID ni kiriting (@userinfobot)
 
 
 @bot.message_handler(commands=['start'])
